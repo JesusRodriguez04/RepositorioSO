@@ -1,0 +1,3 @@
+Cuando intenté leer el archivo con cat me salio acceso denegado
+Cuando intenté editarlo con nano me salio acceso denegado
+ 
